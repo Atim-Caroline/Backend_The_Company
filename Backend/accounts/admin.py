@@ -16,7 +16,7 @@ class BuyerProfileAdmin(admin.ModelAdmin):
 
 @admin.register(SellerProfile)
 class SellerProfileAdmin(admin.ModelAdmin):
-    list_display = ("id", "user", "store_name", "contact_email")
+    list_display = ("id", "user", "store_name", "contact_email","telegram_username")
 
 
 @admin.register(DeliveryPartnerProfile)
